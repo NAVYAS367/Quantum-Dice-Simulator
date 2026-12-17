@@ -455,4 +455,3 @@ st.markdown(
     "<div style='text-align:center;padding:12px'><h3 style='color:#C06C9B'>💗 QUANTUM GLOW</h3><p>Powered by Python, Qiskit and Streamlit</p><p>Where Quantum Physics Meets Fun ✨</p></div>",
     unsafe_allow_html=True,
 )
-

@@ -1,0 +1,19 @@
+
+[theme]
+base = "light"
+primaryColor = "#C06C9B"
+backgroundColor = "#FFF8FC"
+secondaryBackgroundColor = "#F5E8F2"
+textColor = "#493447"
+font = "sans serif"
+baseRadius = "large"
+borderColor = "#E8C9DD"
+showWidgetBorder = true
+chartCategoricalColors = [
+    "#C06C9B",
+    "#A78BFA",
+    "#E9A8C7",
+    "#8C79B8",
+    "#F2C6D8",
+    "#D6A6C9"
+]
